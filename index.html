@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Public API Playground - Explore various public APIs like dog images, jokes, user profiles, and posts.">
+    <title>Public API Playground</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <h1 class="title">Public API Playground</h1>
+            <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark Mode">
+                <span class="icon">🌙</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="grid">
+            <!-- Dog Finder Card -->
+            <section class="card" id="dog-card">
+                <div class="card-header">
+                    <h2>Dog Finder</h2>
+                    <span class="badge">GET</span>
+                </div>
+                <div class="card-body">
+                    <div id="dog-content" class="content-display dog-display">
+                        <div class="placeholder">Click the button to fetch a dog!</div>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <button id="btn-dog" class="btn primary-btn">Get Dog</button>
+                </div>
+            </section>
+
+            <!-- Joke Generator Card -->
+            <section class="card" id="joke-card">
+                <div class="card-header">
+                    <h2>Joke Generator</h2>
+                    <span class="badge">GET</span>
+                </div>
+                <div class="card-body">
+                    <div id="joke-content" class="content-display joke-display">
+                        <div class="placeholder">Looking for a laugh?</div>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <button id="btn-joke" class="btn primary-btn">Get Joke</button>
+                </div>
+            </section>
+
+            <!-- Random User Card -->
+            <section class="card" id="user-card">
+                <div class="card-header">
+                    <h2>Random User Profile</h2>
+                    <span class="badge">GET</span>
+                </div>
+                <div class="card-body">
+                    <div id="user-content" class="content-display user-display">
+                        <div class="placeholder">Generate a random user profile!</div>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <button id="btn-user" class="btn primary-btn">Get User</button>
+                </div>
+            </section>
+
+            <!-- JSONPlaceholder Card -->
+            <section class="card lg-card" id="posts-card">
+                <div class="card-header">
+                    <h2>JSON Data API Explorer</h2>
+                    <div class="header-actions">
+                        <select id="data-type-select" class="select-input" aria-label="Select Data Type">
+                            <option value="posts">Posts</option>
+                            <option value="comments">Comments</option>
+                            <option value="albums">Albums</option>
+                            <option value="photos">Photos</option>
+                        </select>
+                        <span class="badge">GET</span>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <div id="posts-content" class="content-display posts-display">
+                        <div class="placeholder">Load mock data from JSONPlaceholder.</div>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <button id="btn-posts" class="btn primary-btn">Load Data</button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <div id="toast" class="toast hidden">Copied to clipboard!</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
